@@ -62,4 +62,4 @@ Chính sách sẽ được cập nhật khi chức năng hoặc cách xử lý d
 
 Tên ứng dụng: Sam Tet Co Gu Manager
 
-Email: EMAIL_LIEN_HE
+Email: quanghoa300404@gmail.com
